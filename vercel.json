@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo skip",
+  "buildCommand": "bash scripts/vercel_build.sh",
+  "outputDirectory": "build/web"
+}

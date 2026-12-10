@@ -1,0 +1,4 @@
+analyzer:
+  errors:
+    # Flutter 3.50 moved Cupertino to a new package; this app pins 3.50.1.
+    deprecated_member_use: ignore
